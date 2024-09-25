@@ -11,22 +11,27 @@
 
 ### study
 
-## 3. Architecture Design
+## 3. Analysis
 ### 1st iteration 
 
 ### study
 
-## 4. Detailed Design
+## 4. Architecture Design
 ### 1st iteration 
 
 ### study
 
-## 5. Development
+## 5. Detailed Design
 ### 1st iteration 
 
 ### study
 
-## 6. Testing
+## 6. Development
+### 1st iteration 
+
+### study
+
+## 7. Testing
 ### 1st iteration 
 
 ### study
