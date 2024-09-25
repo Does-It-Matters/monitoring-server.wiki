@@ -8,11 +8,13 @@
 
 ## 2. Requirements Definition
 ### 1st iteration 
+- [x] 요구사항 정의 [[go!|02_001. 요구사항 정의]] (24.09.25.)
 
 ### study
 
 ## 3. Analysis
 ### 1st iteration 
+- [x] 분석 [[go!|03_001. 분석]] (24.09.25.)
 
 ### study
 
